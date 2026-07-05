@@ -42,7 +42,7 @@ begin
   try
     // Выполняем GET запрос
     Response := FClient.Get('https://jsonplaceholder.typicode.com/posts/1');
-//    Response := FClient.Get('https://google.com');
+    // Response := FClient.Get('https://google.com');
 
     if Response.StatusCode = 200 then
     begin
