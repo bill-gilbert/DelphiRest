@@ -10,15 +10,18 @@ object Form1: TForm1
   Font.Height = -12
   Font.Name = 'Segoe UI'
   Font.Style = []
+  Position = poScreenCenter
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
   TextHeight = 15
-  object BitBtn1: TBitBtn
+  object btnSendRequest: TBitBtn
     Left = 40
     Top = 80
     Width = 75
     Height = 25
     Caption = #1047#1072#1087#1088#1086#1089
     TabOrder = 0
-    OnClick = BitBtn1Click
+    OnClick = btnSendRequestClick
   end
   object Edit1: TEdit
     Left = 40
